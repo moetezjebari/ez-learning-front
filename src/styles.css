@@ -1,0 +1,35 @@
+/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #6366f1;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #f9fafb; /* gray-50 pour matcher ton design */
+}
+app-root {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+/* Custom transitions */
+.transition-sidebar {
+  transition: width 0.3s ease-in-out;
+}
+
+.card-hover {
+  @apply transition-all duration-200 hover:shadow-lg hover:-translate-y-1;
+}
